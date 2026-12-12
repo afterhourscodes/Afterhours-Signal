@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="Meet independent artists and discover new sounds on AFTERHOURS//SIGNAL.">
+  <title>Artists — AFTERHOURS//SIGNAL</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="index.html"><span class="brand-symbol">◒</span><span>AFTERHOURS<span class="accent">//</span>SIGNAL</span></a>
+    <nav><a href="index.html">Discover</a><a href="index.html#stations">Stations</a><a href="artists.html">Artists</a><a href="for-you.html">For You</a><a class="nav-cta" href="for-you.html">Explore <span>↗</span></a></nav>
+  </header>
+  <main class="wrap discovery-page">
+    <section class="page-intro">
+      <div class="eyebrow"><span class="pulse-dot"></span> THE PEOPLE BEHIND THE SOUND</div>
+      <h1>Independent<br><span>voices.</span></h1>
+      <p>Meet the artists shaping their own frequencies. Explore the people, projects, and sounds behind the music.</p>
+    </section>
+    <section class="section discovery-section">
+      <div class="section-heading">
+        <div><div class="eyebrow">ARTIST DIRECTORY / 001</div><h2>Meet the artists<span class="accent">.</span></h2><p class="muted">A sample of the independent talent SIGNAL is built to spotlight.</p></div>
+        <div class="directory-count"><span id="artist-count">04</span><small>ARTISTS</small></div>
+      </div>
+      <div class="toolbar">
+        <label class="searchbox"><span>⌕</span><input id="artist-search" type="search" placeholder="Search artists, genres, or sounds..." autocomplete="off"></label>
+        <div class="filters" id="artist-filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="electronic">Electronic</button>
+          <button class="filter" data-filter="ambient">Ambient</button>
+          <button class="filter" data-filter="indie">Indie</button>
+        </div>
+      </div>
+      <div class="artist-grid" id="artist-grid"></div>
+      <div class="empty-state hidden" id="artist-empty"><span>⌁</span><h3>No artists found.</h3><p>Try another search or category.</p></div>
+    </section>
+    <section class="join-panel">
+      <div><div class="eyebrow">YOUR SOUND BELONGS HERE</div><h2>Make something<br><span>worth discovering.</span></h2><p>Artist profiles and music submissions are part of the SIGNAL roadmap. Public submissions will go through approval before appearing in discovery.</p></div>
+      <span class="join-mark">♫</span>
+    </section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="index.html"><span class="brand-symbol">◒</span><span>AFTERHOURS<span class="accent">//</span>SIGNAL</span></a><span>INDEPENDENT RADIO · EST. 2026</span><span>SOMEWHERE BETWEEN YESTERDAY & TOMORROW.</span></footer>
+  <script src="artists.js"></script>
+</body>
+</html>

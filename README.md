@@ -2,7 +2,7 @@
 
 An independent internet radio discovery network. Find your frequency.
 
-**Status:** Early development · Phase 1  
+**Status:** Early development · Phase 2 UI foundation  
 **License:** MIT  
 **Stack:** Vanilla HTML, CSS, and JavaScript
 
@@ -28,8 +28,11 @@ Phase 1 is a static frontend prototype:
 - Individual station pages
 - Browser audio playback for compatible public stream URLs
 - Sample station data in `stations.js`
+- Artist discovery directory with searchable demo profiles
+- Curated For You page connecting station and artist discovery
+- Shared navigation across Discover, Stations, Artists, and For You
 
-There is currently no account system, private station access control, approval workflow, backend, chat, or broadcasting infrastructure.
+The artist and For You pages currently use static demo content. There is still no account system, private station access control, artist upload workflow, approval workflow, personalized recommendation engine, backend, chat, or broadcasting infrastructure.
 
 ## Run locally
 
@@ -75,8 +78,8 @@ The project aims to be usable without subscriptions or paid APIs. Static hosting
 
 ## Roadmap
 
-1. **Foundation:** finish the directory and station listening experience.
-2. **Community:** accounts, station creation, private dashboards, public listing requests, and moderation.
+1. **Discovery foundation:** station directory, artist discovery, curated For You experience, and station listening.
+2. **Community:** accounts, combined listener/artist/station identities, private dashboards, public listing requests, and manual moderation.
 3. **Broadcasting:** browser studio and external DJ software support.
 4. **Programming:** scheduled shows, automated playlists, and live handoffs.
 5. **Network:** following, richer discovery, and independent station sites.
