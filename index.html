@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="Discover independent internet radio. Find your frequency with AFTERHOURS//SIGNAL.">
+  <title>AFTERHOURS//SIGNAL — Independent Radio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="index.html"><span class="brand-symbol">◒</span><span>AFTERHOURS<span class="accent">//</span>SIGNAL</span></a>
+    <nav><a class="nav-active" href="index.html">Discover</a><a href="#about">About</a><a class="nav-cta" href="#stations">Explore stations <span>↗</span></a></nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> INDEPENDENT RADIO NETWORK</div>
+        <h1>Find your<br><span>frequency.</span></h1>
+        <p class="hero-sub">A home for independent radio. Discover stations, meet the people behind the broadcasts, and tune into something different.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#stations">Explore the directory <span>→</span></a><a class="button button-quiet" href="#about">What is Signal?</a></div>
+        <div class="hero-meta"><span><b>01</b> DISCOVER</span><span><b>02</b> LISTEN</span><span><b>03</b> CONNECT</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract purple eclipse artwork">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="planet"></div>
+        <div class="art-label art-label-top">SIGNAL FOUND <span>●</span></div>
+        <div class="art-label art-label-bottom">SOMEWHERE BETWEEN<br>YESTERDAY & TOMORROW.</div>
+        <div class="art-cross">+</div>
+      </div>
+    </section>
+
+    <section class="section" id="stations">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE DIRECTORY / 001</div><h2>On the air<span class="accent">.</span></h2><p class="muted">A few frequencies to get you started.</p></div>
+        <div class="directory-count"><span id="station-count">04</span><small>STATIONS</small></div>
+      </div>
+      <div class="toolbar">
+        <label class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="Search stations, genres, or descriptions..." autocomplete="off"></label>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="ambient">Ambient</button>
+          <button class="filter" data-filter="electronic">Electronic</button>
+          <button class="filter" data-filter="chill">Chill</button>
+        </div>
+      </div>
+      <div class="station-grid" id="station-grid"></div>
+      <div class="empty-state hidden" id="empty-state"><span>⌁</span><h3>No frequencies found.</h3><p>Try another search or category.</p></div>
+    </section>
+
+    <section class="manifesto" id="about">
+      <div class="manifesto-mark">◒</div>
+      <div><div class="eyebrow">A DIFFERENT KIND OF RADIO</div><h2>Made by people.<br><span>Powered by passion.</span></h2><p>AFTERHOURS//SIGNAL is a home for independent broadcasters and the communities that tune in. Every station has a voice. Every frequency has a story.</p></div>
+      <div class="manifesto-side"><span>NO ALGORITHM REQUIRED.</span><span>JUST FIND YOUR FREQUENCY.</span></div>
+    </section>
+  </main>
+
+  <footer class="wrap footer"><a class="brand" href="index.html"><span class="brand-symbol">◒</span><span>AFTERHOURS<span class="accent">//</span>SIGNAL</span></a><span>INDEPENDENT RADIO · EST. 2026</span><span>SOMEWHERE BETWEEN YESTERDAY & TOMORROW.</span></footer>
+  <script src="stations.js"></script><script src="app.js"></script>
+</body>
+</html>

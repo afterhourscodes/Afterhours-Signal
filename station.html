@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <title>Station — AFTERHOURS//SIGNAL</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="index.html"><span class="brand-symbol">◒</span><span>AFTERHOURS<span class="accent">//</span>SIGNAL</span></a>
+    <nav><a href="index.html">Discover</a><a class="nav-cta" href="index.html#stations">All stations <span>↗</span></a></nav>
+  </header>
+  <main class="wrap station-page">
+    <a class="back-link" href="index.html#stations">← BACK TO DISCOVER</a>
+    <section class="station-detail" id="station-detail">
+      <div class="detail-art" id="detail-art"><span>◒</span><small>AFTERHOURS FREQUENCY</small></div>
+      <div class="detail-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> INDEPENDENT STATION</div>
+        <div class="detail-tags"><span id="station-genre">GENRE</span><span id="station-region">WORLDWIDE</span></div>
+        <h1 id="station-name">Loading station...</h1>
+        <p class="detail-description" id="station-description"></p>
+        <div class="detail-host"><span class="host-avatar">♫</span><div><small>STATION / BROADCAST</small><strong id="station-host">Independent broadcaster</strong></div></div>
+        <div class="player">
+          <button class="play-button" id="play-button" aria-label="Play station"><span id="play-glyph">▶</span></button>
+          <div class="player-info"><strong id="player-title">Ready when you are.</strong><small id="player-status">PRESS PLAY TO CONNECT</small></div>
+          <div class="player-live"><span class="pulse-dot"></span> STREAM</div>
+        </div>
+        <p class="player-note">Live availability depends on the station's stream provider and connection.</p>
+      </div>
+    </section>
+    <section class="station-about"><div class="eyebrow">ABOUT THIS FREQUENCY</div><p id="station-long-description"></p><div class="station-url" id="station-url"></div></section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="index.html"><span class="brand-symbol">◒</span><span>AFTERHOURS<span class="accent">//</span>SIGNAL</span></a><span>INDEPENDENT RADIO · EST. 2026</span><span>SOMEWHERE BETWEEN YESTERDAY & TOMORROW.</span></footer>
+  <audio id="station-audio" preload="none"></audio>
+  <script src="stations.js"></script><script src="station.js"></script>
+</body>
+</html>
